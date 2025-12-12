@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BIRTHDAY GIFT</title>
+    <style>
+        * {
+            font-family: cursive;
+
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.3);
+
+        }
+
+        body {
+            background-color: #fff0f6;
+        }
+
+        #fati {
+            color: rgb(216, 101, 120);
+            font-size: 2.5cm;
+            display: block;
+            font-size: 2cm;
+        }
+
+        .box {
+            background: white;
+            width: 70%;
+            margin: 2cm auto;
+            padding: 1.5cm;
+            border-radius: 25px;
+            border: 5px solid #ffc0d1;
+            font-size: 0.8cm;
+            color: #444;
+            line-height: 1.5;
+        }
+
+        a {
+            color: #ff69b4;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .float {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+        .confetti {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            background-color: pink;
+            top: -10px;
+            animation: fall 4s infinite ease-in;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 1;
+            }
+
+            100% {
+                transform: translateY(120vh) rotate(720deg);
+                opacity: 0;
+            }
+        }
+        .glow {
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #ff8fb3; }
+    to { text-shadow: 0 0 25px #ff4d88; }
+}
+
+    </style>
+</head>
+<body>
+    <div>
+        <h1 id="fati" class="float glow">Happy Birthday! 🎂💖<br> May your day be as lovely as your smile.</h1>
+    </div>
+    <div class="box">
+        <nav>
+            <a href=birthday2.html>💌 Click to open a secret message
+        </nav>
+    </div>
+    <div class="confetti" style="left:10%; background:#ff69b4;"></div>
+    <div class="confetti" style="left:30%; background:#ff85c2;"></div>
+    <div class="confetti" style="left:50%; background:#ffa4d8;"></div>
+    <div class="confetti" style="left:70%; background:#ffcce8;"></div>
+    <div class="confetti" style="left:90%; background:#ffe6f4;"></div>
+    
+</body>
+</html>
